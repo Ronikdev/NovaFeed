@@ -1,0 +1,4 @@
+[build]
+  # Install dependencies if they are missing (e.g. builds that skip the install step), then build.
+  command = "([ -x node_modules/.bin/vite ] || npm ci) && npm run build"
+  publish = "dist"
